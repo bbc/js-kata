@@ -30,7 +30,7 @@ Implement the ticket below on this project. The address data is already availabl
 # Ticket-130
 
 As an international user
-I want to recieve your product
+I want to receive your product
 
 _background_
 Our business is growing and we now need to print off address information around the world. It has come to the attention of the product that the UK format for address labels is not valid for all countries.
